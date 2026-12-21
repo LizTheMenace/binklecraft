@@ -76,10 +76,20 @@
       "Admin": "#f97316",
       "Moderator": "#3b82f6",
       "Build Team": "#a855f7"
-    }
+    },
+    "members": [
+
+    ]
   },
-
-
+  "vote": {
+    "links": [
+    ]
+  },
+  "discordCta": {
+    "title": "Join our Discord",
+    "text": "Chat with the community, get support and stay up to date.",
+    "button": "Join Discord"
+  },
   "footer": {
     "copyright": "© {year} {name}. All rights reserved.",
     "disclaimer": "Not affiliated with Mojang Studios or Microsoft.",
