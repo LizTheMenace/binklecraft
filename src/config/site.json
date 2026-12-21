@@ -77,18 +77,6 @@
       "Moderator": "#3b82f6",
       "Build Team": "#a855f7"
     },
-    "members": [
-      { "uuid": "899d5fb1-bea1-4511-b0b3-cfe719f42d1c", "rank": "Admin" },
-      { "uuid": "14b4af0a-9dd2-4e47-bc8e-4f7bbc8c50b3", "rank": "Admin" },
-      { "uuid": "56c5fc3a-e365-4c49-91fa-d12a61fc986f", "rank": "Admin" }
-    ]
-  },
-  "vote": {
-    "links": [
-    ]
-  },
-    "discordCta": {
-  },
   "footer": {
     "copyright": "© {year} {name}. All rights reserved.",
     "disclaimer": "Not affiliated with Mojang Studios or Microsoft.",
