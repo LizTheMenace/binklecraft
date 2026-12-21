@@ -87,6 +87,8 @@
     "links": [
     ]
   },
+    "discordCta": {
+  },
   "footer": {
     "copyright": "© {year} {name}. All rights reserved.",
     "disclaimer": "Not affiliated with Mojang Studios or Microsoft.",
