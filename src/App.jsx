@@ -16,8 +16,6 @@ export default function App() {
                 <Hero />
                 <ServerInfo />
                 <About />
-                <Staff />
-                <Vote />
             </main>
             <Footer />
         </>
