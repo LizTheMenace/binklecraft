@@ -80,24 +80,12 @@
     "members": [
       { "uuid": "899d5fb1-bea1-4511-b0b3-cfe719f42d1c", "rank": "Admin" },
       { "uuid": "14b4af0a-9dd2-4e47-bc8e-4f7bbc8c50b3", "rank": "Admin" },
-      { "uuid": "56c5fc3a-e365-4c49-91fa-d12a61fc986f", "rank": "Admin" },
-      { "uuid": "5c3b826d-1240-44cc-8a34-9329dc8cd719", "rank": "Moderator" },
-      { "uuid": "393c12b8-c809-4b96-b9c7-c3cd7c49cc7e", "rank": "Moderator" },
-      { "uuid": "088d7f0d-c2a9-47e5-81a3-fc8d1bab18a3", "rank": "Moderator"},
-      { "uuid": "7d1c48d8-a3f7-4452-8373-d66a2d088451", "rank": "Build Team"},
-      { "uuid": "c04816eb-0e57-4024-bb2f-5137070a6c9e", "rank": "Build Team"},
-      { "uuid": "b3626e6e-f5c0-4891-be98-dcd1c079d4ad", "rank": "Build Team"},
-      { "uuid": "2ef3c601-34f9-4ecc-9296-b7230ba59fcd", "rank": "Build Team"}
+      { "uuid": "56c5fc3a-e365-4c49-91fa-d12a61fc986f", "rank": "Admin" }
     ]
   },
   "vote": {
     "links": [
     ]
-  },
-  "discordCta": {
-    "title": "Join our Discord",
-    "text": "Chat with the community, get support and stay up to date.",
-    "button": "Join Discord"
   },
   "footer": {
     "copyright": "© {year} {name}. All rights reserved.",
