@@ -1,0 +1,110 @@
+{
+  "language": "en",
+  "theme": "ocean-dark",
+  "meta": {
+    "title": "Binklecraft | Minecraft Events Server",
+    "description": "burger"
+  },
+  "server": {
+    "name": "Binklecraft",
+    "ip": "binklecraft.net",
+    "maintenance": false,
+    "statusApi": "https://api.mcsrvstat.us/3/binklecraft.net",
+    "refreshInterval": 60
+  },
+  "links": {
+    "discord": "https://discord.gg/z8V9qgFzEe",
+    "shop": "https://www.patreon.com/cw/froggyhardcore"
+  },
+  "hero": {
+    "backgroundImage": "/images/background.png",
+    "logo": {
+      "image": "/images/logo.png",
+      "alt": "Binklecraft"
+    },
+    "slogan": "",
+    "copyNotice": "Server IP copied to clipboard!",
+    "buttons": {
+      "discord": "Discord",
+      "shop": "Patreon"
+    }
+  },
+  "serverInfo": {
+    "loading": "Loading...",
+    "playersFormat": "{online} / {max}",
+    "status": {
+      "online": "Online",
+      "offline": "Offline",
+      "maintenance": "Maintenance"
+    },
+    "items": [
+      { "type": "status", "label": "Server Status", "icon": "activity" },
+      { "type": "text", "label": "Uptime", "value": "24/7", "icon": "clock" },
+      { "type": "text", "label": "Supported Versions", "value": "26.4", "icon": "package" }
+    ]
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "What makes our server special.",
+    "cards": [
+      {
+        "image": "/images/survival.png",
+        "title": "Survival",
+        "text": "Explore, build, and survive together with the community in our long running survival world."
+      },
+      {
+        "image": "/images/community.png",
+        "title": "Community",
+        "text": "Join a friendly and active community with players from all over the world."
+      },
+      {
+        "image": "/images/events.png",
+        "title": "Events",
+        "text": "Take part in our events, including seasonal celebrations, minigames, and civilization servers."
+      }
+    ]
+  },
+  "staff": {
+    "title": "Our Team",
+    "subtitle": "The people who keep the server running.",
+    "avatarApi": "https://api.mcheads.org/head/{uuid}/256",
+    "profileApi": "https://playerdb.co/api/player/minecraft/{uuid}",
+    "unknownName": "Unknown",
+    "scrollSpeed": 50,
+    "ranks": {
+      "Owner": "#ef4444",
+      "Admin": "#f97316",
+      "Moderator": "#3b82f6",
+      "Build Team": "#a855f7"
+    },
+    "members": [
+      { "uuid": "899d5fb1-bea1-4511-b0b3-cfe719f42d1c", "rank": "Admin" },
+      { "uuid": "14b4af0a-9dd2-4e47-bc8e-4f7bbc8c50b3", "rank": "Admin" },
+      { "uuid": "56c5fc3a-e365-4c49-91fa-d12a61fc986f", "rank": "Admin" },
+      { "uuid": "5c3b826d-1240-44cc-8a34-9329dc8cd719", "rank": "Moderator" },
+      { "uuid": "393c12b8-c809-4b96-b9c7-c3cd7c49cc7e", "rank": "Moderator" },
+      { "uuid": "088d7f0d-c2a9-47e5-81a3-fc8d1bab18a3", "rank": "Moderator"},
+      { "uuid": "7d1c48d8-a3f7-4452-8373-d66a2d088451", "rank": "Build Team"},
+      { "uuid": "c04816eb-0e57-4024-bb2f-5137070a6c9e", "rank": "Build Team"},
+      { "uuid": "b3626e6e-f5c0-4891-be98-dcd1c079d4ad", "rank": "Build Team"},
+      { "uuid": "2ef3c601-34f9-4ecc-9296-b7230ba59fcd", "rank": "Build Team"}
+    ]
+  },
+  "vote": {
+    "links": [
+    ]
+  },
+  "discordCta": {
+    "title": "Join our Discord",
+    "text": "Chat with the community, get support and stay up to date.",
+    "button": "Join Discord"
+  },
+  "footer": {
+    "copyright": "© {year} {name}. All rights reserved.",
+    "disclaimer": "Not affiliated with Mojang Studios or Microsoft.",
+    "buttons": {
+      "discord": "Discord",
+      "shop": "Patreon"
+    }
+  }
+}
