@@ -18,7 +18,6 @@ export default function App() {
                 <About />
                 <Staff />
                 <Vote />
-                <DiscordCta />
             </main>
             <Footer />
         </>
