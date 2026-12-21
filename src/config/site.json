@@ -76,7 +76,10 @@
       "Admin": "#f97316",
       "Moderator": "#3b82f6",
       "Build Team": "#a855f7"
-    },
+    }
+  },
+
+
   "footer": {
     "copyright": "© {year} {name}. All rights reserved.",
     "disclaimer": "Not affiliated with Mojang Studios or Microsoft.",
